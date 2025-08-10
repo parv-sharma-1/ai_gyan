@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+ Copyright (c) 2020 SAP SE or an SAP affiliate company. All rights reserved
+-->
+<config xmlns="http://www.hybris.com/cockpit/config"
+		xmlns:y="http://www.hybris.com/cockpit/config/hybris">
+
+	<!-- aitoolkit UI configuration should be provided here -->
+
+	<!--<context component="component-code" module="aitoolkit">-->
+		<!--Please check documentation for code snippets for specific components-->
+	<!--</context>-->
+
+	<context type="Product" component="editorareaactions" merge-by="type">
+		<y:actions>
+			<y:group qualifier="common" position="10">
+				<y:label>actiongroup.common</y:label>
+				<y:action action-id="org.valtech.sap.api.action.productInfoAIAction" property="currentObject"/>
+			</y:group>
+		</y:actions>
+	</context>
+
+</config>

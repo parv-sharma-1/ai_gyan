@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+ Copyright (c) 2020 SAP SE or an SAP affiliate company. All rights reserved
+-->
+<widget-definition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="http://www.hybris.com/schema/cockpitng/widget-definition.xsd"
+	id="org.valtech.sap.ai.widgets.aitoolkitwidget">
+	<name>aitoolkit Sample Widget</name>
+	<description>aitoolkit Sample Widget</description>
+	<defaultTitle>aitoolkit Sample Widget</defaultTitle>
+	<author>Extgen</author>
+	<version>1.0</version>
+	<view src="aitoolkitwidget.zul" />
+	<keywords>
+		<keyword>aitoolkit</keyword>
+	</keywords>
+	<controller class="org.valtech.sap.ai.widgets.AitoolkitController" />
+</widget-definition>

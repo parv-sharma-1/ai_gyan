@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!--
+ Copyright (c) 2020 SAP SE or an SAP affiliate company. All rights reserved
+-->
+<!--
+	ATTENTION: This is just an example file. You have to edit it according to your needs.
+-->
+
+<beans xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="beans.xsd">
+
+    <!-- Example Data POJO
+
+        <bean class="com.hybris.backoffice.data.MyPojo">
+            <property name="id" type="String"/>
+            <property name="flag" type="boolean"/>
+        </bean>
+    -->
+
+    <bean class="org.valtech.sap.ai.OpenAIChatRequest">
+        <property name="messages" type="java.util.List&lt;org.valtech.sap.ai.OpenAIMessage&gt;"/>
+        <property name="model" type="java.lang.String"/>
+    </bean>
+
+    <bean class="org.valtech.sap.ai.OpenAIMessage">
+        <property name="role" type="String"/>
+        <property name="content" type="String"/>
+    </bean>
+
+    <bean class="org.valtech.sap.ai.OpenAIChatResponse">
+        <property name="choices" type="java.util.List&lt;org.valtech.sap.ai.OpenAIChoice&gt;"/>
+    </bean>
+
+    <bean class="org.valtech.sap.ai.OpenAIChoice">
+        <property name="index" type="Integer"/>
+        <property name="message" type="org.valtech.sap.ai.OpenAIMessage"/>
+    </bean>
+
+
+
+</beans>

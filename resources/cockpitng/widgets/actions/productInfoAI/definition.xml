@@ -1,0 +1,19 @@
+<action-definition id="org.valtech.sap.api.action.productInfoAIAction" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:noNamespaceSchemaLocation="http://www.hybris.com/schema/cockpitng/action-definition.xsd">
+
+    <name>ProductInfoAIAction</name>
+    <description>ProductInfoAIAction</description>
+    <author>Me</author>
+    <version>0.1</version>
+
+    <actionClassName>org.valtech.sap.ai.actions.ProductInfoAIAction</actionClassName>
+
+    <inputType>de.hybris.platform.core.model.product.ProductModel</inputType>
+    <outputType>de.hybris.platform.core.model.product.ProductModel</outputType>
+
+    <!-- folder icons with the icons must be created in the following directory: myextension/backoffice/resources/widgets/actions/myaction -->
+    <iconUri>icons/icon1.png</iconUri>
+    <iconHoverUri>icons/icon1.png</iconHoverUri>
+    <iconDisabledUri>icons/icon1.png</iconDisabledUri>
+
+</action-definition>

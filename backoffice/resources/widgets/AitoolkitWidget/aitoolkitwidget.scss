@@ -1,0 +1,13 @@
+@charset "utf-8";
+@import "./support/aitoolkitwidget-variables.scss";
+
+.yw-labelstyle
+{
+	color: $aitoolkit-label-text-color;
+}
+
+.aitoolkit-container {
+	background: $aitoolkit-container-background;
+	font-family: $aitoolkit-container-font-family;
+	font-size: $aitoolkit-container-font-size;
+}
